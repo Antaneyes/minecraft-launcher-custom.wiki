@@ -71,3 +71,11 @@ Si has tocado código del propio launcher (ej. `index.js`, `utils/updater.js`) y
 - Compila el nuevo `.exe`.
 - Crea una Release en GitHub.
 - El launcher avisará a los jugadores de que hay una nueva versión de la aplicación.
+
+## 5. Modo Admin (Archivos Locales)
+
+Si eres administrador y quieres probar mods o configuraciones sin que el launcher te los borre:
+
+1.  Crea un archivo vacío llamado **`.admin`** en la carpeta del juego (`%APPDATA%\.minecraft_server_josh`).
+2.  El launcher detectará este archivo y **saltará la limpieza de mods**.
+3.  Podrás tener archivos extra (minimapas, mods de prueba) mezclados con los del servidor sin perderlos.
