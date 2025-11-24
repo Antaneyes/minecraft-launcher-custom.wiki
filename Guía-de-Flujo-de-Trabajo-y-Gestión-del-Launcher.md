@@ -138,6 +138,13 @@ Para evitar problemas donde la versión estable (`master`) sea "más nueva" que 
 3.  El launcher pensará que la estable es más nueva y forzará a los usuarios beta a bajar de versión.
 
 ### ¿Cómo hacerlo?
+
+-Simplemente ejecuta este comando desde cualquier rama (asegúrate de no tener cambios pendientes):
+    ```powershell
+    npm run promote
+    ```
+
+-Manualmente
 Justo después de lanzar una estable:
 
 ```powershell
